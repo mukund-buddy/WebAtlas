@@ -20,7 +20,10 @@
     ],
     "proTip": "Add after:2025 or before:2024 to any query to filter results by publication year without opening the Tools menu.",
     "pricing": "Free",
-    "alternatives": ["perplexity", "wolfram-alpha"],
+    "alternatives": [
+      "perplexity",
+      "wolfram-alpha"
+    ],
     "featured": true,
     "addedAt": "2026-12-01",
     "updatedAt": "2026-12-08"
@@ -46,7 +49,10 @@
     ],
     "proTip": "Always click through two or three cited primary sources when making financial, medical, or technical decisions.",
     "pricing": "Freemium",
-    "alternatives": ["google-search", "wolfram-alpha"],
+    "alternatives": [
+      "google-search",
+      "wolfram-alpha"
+    ],
     "featured": true,
     "addedAt": "2026-12-01",
     "updatedAt": "2026-12-08"
@@ -72,7 +78,10 @@
     ],
     "proTip": "Press Ctrl+Alt+Shift+S (or Cmd+Option+Shift+S) to open the quick export dialog with live file-size preview.",
     "pricing": "Freemium",
-    "alternatives": ["squoosh", "coolors"],
+    "alternatives": [
+      "squoosh",
+      "coolors"
+    ],
     "featured": true,
     "addedAt": "2026-12-02",
     "updatedAt": "2026-12-08"
@@ -98,7 +107,9 @@
     ],
     "proTip": "Press Ctrl+Shift+E to export a transparent PNG with embedded scene data so you can re-open and edit the image later.",
     "pricing": "Open Source",
-    "alternatives": ["notion"],
+    "alternatives": [
+      "notion"
+    ],
     "featured": false,
     "addedAt": "2026-12-02",
     "updatedAt": "2026-12-08"
@@ -124,7 +135,9 @@
     ],
     "proTip": "Paste a broken URL into web.archive.org/web/*/YOUR-URL to jump straight to the snapshot calendar.",
     "pricing": "Free",
-    "alternatives": ["google-search"],
+    "alternatives": [
+      "google-search"
+    ],
     "featured": false,
     "addedAt": "2026-12-03",
     "updatedAt": "2026-12-08"
@@ -150,7 +163,9 @@
     ],
     "proTip": "Append mdn to any CSS or JS search query in your browser bar to land directly on the official reference page.",
     "pricing": "Free",
-    "alternatives": ["roadmap-sh"],
+    "alternatives": [
+      "roadmap-sh"
+    ],
     "featured": true,
     "addedAt": "2026-12-03",
     "updatedAt": "2026-12-08"
@@ -176,7 +191,9 @@
     ],
     "proTip": "Install Squoosh as a Progressive Web App from your browser address bar to compress images completely offline.",
     "pricing": "Open Source",
-    "alternatives": ["photopea"],
+    "alternatives": [
+      "photopea"
+    ],
     "featured": false,
     "addedAt": "2026-12-04",
     "updatedAt": "2026-12-08"
@@ -202,7 +219,10 @@
     ],
     "proTip": "Use plain comparisons like 'compare GDP of India and Japan since 2000' to generate instant side-by-side charts.",
     "pricing": "Freemium",
-    "alternatives": ["google-search", "perplexity"],
+    "alternatives": [
+      "google-search",
+      "perplexity"
+    ],
     "featured": false,
     "addedAt": "2026-12-04",
     "updatedAt": "2026-12-08"
@@ -228,7 +248,9 @@
     ],
     "proTip": "Click the glasses icon in the generator toolbar to preview how your palette looks across different types of color vision deficiency.",
     "pricing": "Freemium",
-    "alternatives": ["photopea"],
+    "alternatives": [
+      "photopea"
+    ],
     "featured": false,
     "addedAt": "2026-12-05",
     "updatedAt": "2026-12-08"
@@ -254,7 +276,9 @@
     ],
     "proTip": "Focus only on the purple recommended path nodes first before exploring optional side branches.",
     "pricing": "Open Source",
-    "alternatives": ["mdn-web-docs"],
+    "alternatives": [
+      "mdn-web-docs"
+    ],
     "featured": false,
     "addedAt": "2026-12-05",
     "updatedAt": "2026-12-08"
@@ -280,7 +304,9 @@
     ],
     "proTip": "Start with one simple inbox page and two databases rather than building complex nested dashboards on day one.",
     "pricing": "Freemium",
-    "alternatives": ["excalidraw"],
+    "alternatives": [
+      "excalidraw"
+    ],
     "featured": false,
     "addedAt": "2026-12-06",
     "updatedAt": "2026-12-08"
@@ -306,7 +332,9 @@
     ],
     "proTip": "Turn on Quick Save in Settings when transferring batches of files between your own phone and laptop.",
     "pricing": "Open Source",
-    "alternatives": ["squoosh"],
+    "alternatives": [
+      "squoosh"
+    ],
     "featured": false,
     "addedAt": "2026-12-06",
     "updatedAt": "2026-12-08"
@@ -332,7 +360,10 @@
     ],
     "proTip": "Open the repository's raw Markdown index on a phone or e-reader for a distraction-free reading list that still links to every book.",
     "pricing": "Open Source",
-    "alternatives": ["mdn-web-docs", "roadmap-sh"],
+    "alternatives": [
+      "mdn-web-docs",
+      "roadmap-sh"
+    ],
     "featured": false,
     "addedAt": "2026-12-09",
     "updatedAt": "2026-12-09"
@@ -358,9 +389,2184 @@
     ],
     "proTip": "Filter for APIs marked No authentication and Yes CORS when you want a front-end-only prototype that works without a backend proxy.",
     "pricing": "Open Source",
-    "alternatives": ["free-programming-books", "mdn-web-docs"],
+    "alternatives": [
+      "free-programming-books",
+      "mdn-web-docs"
+    ],
     "featured": false,
     "addedAt": "2026-12-09",
     "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "devdocs",
+    "name": "DevDocs",
+    "url": "https://devdocs.io",
+    "domain": "devdocs.io",
+    "category": "learning-docs",
+    "tagline": "Search 100+ API docs in one fast, offline-ready interface.",
+    "summary": "DevDocs puts the official documentation for JavaScript, Python, React, CSS and many other tools into one searchable web app. It works offline after the first load and needs no account.",
+    "detailedGuide": [
+      "Open devdocs.io and enable the languages or frameworks you use from the preferences panel on the left.",
+      "Press forward slash to search every enabled documentation set at once, then use the arrow keys to move between results.",
+      "Turn on offline mode in the same panel so the docs you picked keep working without a network connection."
+    ],
+    "bestFor": "Developers who look up API references many times a day.",
+    "keyFeatures": [
+      "Instant search across more than 100 documentation sets",
+      "Full offline mode after the first visit",
+      "Keyboard shortcuts for search and navigation"
+    ],
+    "proTip": "Enable only the five or six docs you really use, so search results stay short.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "mdn-web-docs",
+      "free-programming-books"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "regex101",
+    "name": "Regex101",
+    "url": "https://regex101.com",
+    "domain": "regex101.com",
+    "category": "free-utilities",
+    "tagline": "Build and debug regular expressions with live explanations.",
+    "summary": "Regex101 tests a pattern against your own text and explains every part of it in plain words. It supports several regex flavours and shows each match step, so a broken pattern is easy to fix.",
+    "detailedGuide": [
+      "Paste your sample text into the test string box and type your pattern above it. Matches highlight as you type.",
+      "Read the explanation panel on the right to see what each token in the pattern does.",
+      "Pick the correct flavour from the left menu before you test, because PHP, Python and JavaScript handle some syntax differently."
+    ],
+    "bestFor": "Anyone who writes or debugs regular expressions.",
+    "keyFeatures": [
+      "Live match highlighting as you type",
+      "Plain-language explanation of every token",
+      "Shareable saved patterns with unit tests"
+    ],
+    "proTip": "Use the code generator on the left to copy the working pattern straight into your language.",
+    "pricing": "Free",
+    "alternatives": [
+      "devdocs",
+      "squoosh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "tldraw",
+    "name": "tldraw",
+    "url": "https://tldraw.com",
+    "domain": "tldraw.com",
+    "category": "productivity",
+    "tagline": "A fast shared whiteboard that opens in the browser.",
+    "summary": "tldraw is a free online whiteboard for sketches, diagrams and quick plans. It opens in one click, saves work in the browser, and lets you share a live board with a link.",
+    "detailedGuide": [
+      "Open tldraw.com and start drawing at once. No account is needed for a local board.",
+      "Use the share button to send a live link, so other people can draw on the same board with you.",
+      "Export the board as an image or SVG from the main menu when you need to put it in a document."
+    ],
+    "bestFor": "Quick diagrams and whiteboard sessions without an account.",
+    "keyFeatures": [
+      "Instant canvas with no sign-up",
+      "Live sharing with a link",
+      "Export to image or SVG"
+    ],
+    "proTip": "Press the number keys to switch tools, so your hands stay on the canvas.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "excalidraw",
+      "notion"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "yt-dlp",
+    "name": "yt-dlp",
+    "url": "https://github.com/yt-dlp/yt-dlp",
+    "domain": "github.com",
+    "category": "free-utilities",
+    "tagline": "Download video and audio from over a thousand sites with one command.",
+    "summary": "yt-dlp is a free command line tool that saves video and audio from YouTube and many other websites. It is a faster, actively maintained fork of youtube-dl and runs on Windows, macOS and Linux. The project is public and maintained by a large community.",
+    "detailedGuide": [
+      "Install it with pip, Homebrew or a prebuilt binary from the releases page, then run yt-dlp followed by a page link to download at the best quality available.",
+      "Use flags such as -f to pick a format, -x to extract audio only, and --playlist-start or --playlist-end to grab just part of a playlist.",
+      "Pass -o with a name template to keep file names tidy, and add --cookies-from-browser so private or age restricted pages work."
+    ],
+    "bestFor": "People who want to keep their own copies of videos and audio offline.",
+    "keyFeatures": [
+      "Works with more than a thousand video and audio sites",
+      "Unlicense, so it is free to use and modify",
+      "Format, quality and playlist controls from the command line"
+    ],
+    "proTip": "Run yt-dlp -U to update the tool, because sites change often and old builds stop working.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "localsend",
+      "squoosh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "rustdesk",
+    "name": "RustDesk",
+    "url": "https://rustdesk.com",
+    "domain": "rustdesk.com",
+    "category": "productivity",
+    "tagline": "Free remote desktop access you can run on your own server.",
+    "summary": "RustDesk is an open source remote desktop app, built as a free alternative to TeamViewer and AnyDesk. You can connect through the public relay servers or host the relay yourself for full control of your data. It works on Windows, macOS, Linux, Android and iOS.",
+    "detailedGuide": [
+      "Download the app for both computers, open it and note the nine digit ID and password shown on the machine you want to reach.",
+      "Enter that ID from the other computer, accept the prompt, and the remote screen opens in a window you can resize.",
+      "For regular use, set a permanent password and host your own relay server so sessions never pass through a third party."
+    ],
+    "bestFor": "People who need to help family or reach their own computers from a distance.",
+    "keyFeatures": [
+      "AGPL-3.0 licence with a self hosted relay option",
+      "File transfer and clipboard sharing inside a session",
+      "Clients for desktop and mobile"
+    ],
+    "proTip": "Save trusted devices in the address book so you do not have to type an ID every time.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "localsend",
+      "notion"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-10",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "mermaid-live",
+    "name": "Mermaid Live Editor",
+    "url": "https://mermaid.live",
+    "domain": "mermaid.live",
+    "category": "design-media",
+    "tagline": "Turn plain text into flowcharts and diagrams in the browser.",
+    "summary": "Mermaid Live Editor draws flowcharts, sequence diagrams, Gantt charts and class diagrams from short text code. The diagram redraws as you type, so changes take seconds. It is the official online editor for the open source Mermaid project and needs no account.",
+    "detailedGuide": [
+      "Open mermaid.live and pick a sample diagram from the templates menu to see the text syntax.",
+      "Replace the sample lines with your own steps, and watch the preview update on the right as you type.",
+      "Export the result as PNG or SVG, or copy the text code into GitHub, Notion or any Markdown file that supports Mermaid."
+    ],
+    "bestFor": "Anyone who needs a clean diagram without dragging shapes around.",
+    "keyFeatures": [
+      "Live preview of every change as you type",
+      "Export to PNG, SVG or a shareable edit link",
+      "Mermaid is MIT licensed and works inside Markdown"
+    ],
+    "proTip": "Keep the code in your notes next to the image, so you can fix the diagram later without redrawing it.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "excalidraw",
+      "tldraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "freecodecamp",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org",
+    "domain": "freecodecamp.org",
+    "category": "learning-docs",
+    "tagline": "Learn to code free with full courses, projects, and certifications.",
+    "summary": "freeCodeCamp teaches web development, data science, and machine learning through hands-on lessons in the browser. Every course, project, and certification is free and open source.",
+    "detailedGuide": [
+      "Open freecodecamp.org and pick a certification, from Responsive Web Design to Machine Learning with Python. Lessons start at the very beginning, so no setup is needed.",
+      "Each step asks you to write code in the editor and run it straight away. The site checks your answer at once and shows the tests that still fail.",
+      "Finish the five projects in a certification to claim its free certificate. Adapt the same projects for your own portfolio, and join the forum or the Discord for help."
+    ],
+    "bestFor": "Beginners who want a structured, free coding path and working projects for a portfolio.",
+    "keyFeatures": [
+      "Hundreds of hours of interactive lessons and projects",
+      "Free verified certifications in web development and data science",
+      "Built-in editor with instant test results"
+    ],
+    "proTip": "Use the curriculum search box on the site to jump straight to one topic instead of scrolling the whole map.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "roadmap-sh",
+      "mdn-web-docs"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "slug": "have-i-been-pwned",
+    "name": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com",
+    "domain": "haveibeenpwned.com",
+    "category": "free-utilities",
+    "tagline": "Check if your email or password leaked in a known data breach.",
+    "summary": "Have I Been Pwned collects known data breaches and lets you search them by email address. It tells you which breaches touched your account and what data was exposed.",
+    "detailedGuide": [
+      "Open haveibeenpwned.com and enter your email address. The site lists every breach that included it, with the date and the kinds of data taken, such as emails, passwords, or phone numbers.",
+      "Read the advice under each breach: change the password there, turn on two-factor login, and stop reusing that password on other sites.",
+      "Check a password on the passwords page before you use it. The page shows how many times that exact password appeared in public leaks, without storing what you typed."
+    ],
+    "bestFor": "Anyone who wants to check old and current accounts and block reused passwords.",
+    "keyFeatures": [
+      "Free email search across thousands of known breaches",
+      "Password check that does not upload the password itself",
+      "Email alerts when a new breach includes your address"
+    ],
+    "proTip": "Sign up for the free notify service so the site emails you when your address shows up in a new breach.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "google-search"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "slug": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org",
+    "domain": "openstreetmap.org",
+    "category": "search-research",
+    "tagline": "Free open map of the world that anyone can read and improve.",
+    "summary": "OpenStreetMap is a community-built map that covers every country, with streets, shops, footpaths, and landmarks. The data is open, so anyone can use it for apps, research, or offline maps.",
+    "detailedGuide": [
+      "Open openstreetmap.org and search for a place, then zoom in to see streets, paths, and points of interest that other maps often skip.",
+      "Right-click any spot to see its coordinates and a list of nearby objects. Use the share button to copy a link or get directions from another map tool.",
+      "Click Edit to contribute: trace a missing road, add a shop, or fix a wrong name. Install one of the free phone apps to keep the map offline."
+    ],
+    "bestFor": "Navigation without a closed map service, local map data, and map data for apps or study.",
+    "keyFeatures": [
+      "Complete open map data in many languages",
+      "Free offline map apps for phone",
+      "Community editing with no paid plan"
+    ],
+    "proTip": "Use the share panel to copy exact coordinates for any point instead of reading them by hand.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "google-search"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "slug": "drawio",
+    "name": "draw.io",
+    "url": "https://app.diagrams.net",
+    "domain": "diagrams.net",
+    "category": "productivity",
+    "tagline": "Draw flowcharts, network maps, and UML diagrams in the browser with no signup.",
+    "summary": "draw.io is a free diagramming app that runs fully in the browser and saves files to your own device or cloud drive. It covers flowcharts, org charts, network topology, UML, and wireframes, and it works offline once loaded.",
+    "detailedGuide": [
+      "Open app.diagrams.net and pick where to keep files: your device, Google Drive, OneDrive, or Dropbox. Choosing Device needs no account at all.",
+      "Drag shapes from the left panel onto the canvas, then click any shape to edit its label. Use the search box in the shape panel to find icons for AWS, Azure, Kubernetes, or electrical symbols.",
+      "Export with File, Export as to get PNG, SVG, PDF, or HTML, and use Arrange, Insert, or the align tools to keep connectors tidy on large diagrams."
+    ],
+    "bestFor": "Quick flowcharts, system architecture diagrams, and wireframes without a paid tool.",
+    "keyFeatures": [
+      "No account needed when saving to device",
+      "Large shape libraries for cloud, network, and UML diagrams",
+      "Exports to PNG, SVG, PDF, HTML, and editable XML"
+    ],
+    "proTip": "Press Ctrl+Shift+H (Cmd+Shift+H on Mac) to open the shape search and drop any icon by name instead of hunting through categories.",
+    "pricing": "Free",
+    "alternatives": [
+      "excalidraw",
+      "tldraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "caniuse",
+    "name": "Can I use",
+    "url": "https://caniuse.com",
+    "domain": "caniuse.com",
+    "category": "learning-docs",
+    "tagline": "Check which browsers support a web feature before you ship it.",
+    "summary": "Can I use shows browser support tables for HTML, CSS, JavaScript, and web APIs, with global usage percentages and known bugs. It is the fastest way to know if a feature is safe for your visitors.",
+    "detailedGuide": [
+      "Search a feature by name, such as flexbox, container queries, or WebP, and read the support table across Chrome, Safari, Firefox, Edge, and mobile browsers.",
+      "Set your own browser targets in Settings so the tables mark features as supported or unsupported for the exact audience you care about.",
+      "Open the Notes tab under any feature to read known bugs and workarounds, and use the Compare view to check several features side by side."
+    ],
+    "bestFor": "Front-end developers and anyone deciding whether a CSS or JavaScript feature is safe to use.",
+    "keyFeatures": [
+      "Support tables for desktop and mobile browsers",
+      "Global and regional usage percentages",
+      "Known issues and polyfill notes per feature"
+    ],
+    "proTip": "Add ?compare= to the URL with feature names, like caniuse.com/?compare=flexbox,grid, to see several features in one table.",
+    "pricing": "Free",
+    "alternatives": [
+      "mdn-web-docs",
+      "devdocs"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "system-design-primer",
+    "name": "System Design Primer",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Learn how to design large systems, with diagrams, trade-offs, and interview practice.",
+    "summary": "System Design Primer is a free GitHub guide that explains how to build large-scale systems: caching, load balancing, databases, queues, and consistency. It includes diagrams, real-world case studies, Anki flashcards, and practice problems.",
+    "detailedGuide": [
+      "Open the repository and read the index first. It links short topic pages on scalability, caching, CDNs, databases, and asynchronous processing, each with diagrams and trade-off tables.",
+      "Work through the case studies, such as designing a URL shortener or a web crawler, and compare your answer with the sample solution before reading it.",
+      "Use the Anki flashcard decks and the interview question list to revise, and follow the linked further-reading sources when you want depth on one topic."
+    ],
+    "bestFor": "Developers preparing for system design interviews and anyone learning how big web systems are built.",
+    "keyFeatures": [
+      "Free and open source under CC BY 4.0",
+      "Diagrams and trade-off tables for core building blocks",
+      "Case studies, Anki flashcards, and interview questions"
+    ],
+    "proTip": "Read the solutions only after you sketch your own design. The repository is built for that order and the practice is where the learning happens.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "free-programming-books",
+      "roadmap-sh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "hoppscotch",
+    "name": "Hoppscotch",
+    "url": "https://hoppscotch.io",
+    "domain": "hoppscotch.io",
+    "category": "free-utilities",
+    "tagline": "Send API requests from your browser without installing desktop software.",
+    "summary": "Hoppscotch is an open source API client that runs in the browser. You can send REST, GraphQL, WebSocket, SSE and MQTT requests, inspect responses, and save requests into collections. It needs no account for basic use and the whole project is MIT licensed.",
+    "detailedGuide": [
+      "Open the site and pick a method such as GET, then paste an endpoint like a public test API and press Send. The response, status code, headers and timing appear in the right panel.",
+      "Organise your work into collections and environments, so tokens and base URLs stay in one place and you can swap between a test and production server.",
+      "Share a collection link with a teammate, or use the code snippet button to copy the same request as curl or JavaScript for your own project."
+    ],
+    "bestFor": "Developers testing APIs quickly, and anyone without admin rights to install a desktop API client.",
+    "keyFeatures": [
+      "Open source under the MIT licence",
+      "REST, GraphQL, WebSocket, SSE and MQTT support",
+      "Collections, environments and shareable links",
+      "Works in the browser with no install"
+    ],
+    "proTip": "Save your tokens as environment variables instead of pasting them into each request. It keeps secrets out of shared collection links.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "regex101",
+      "public-apis"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "slug": "carbon",
+    "name": "Carbon",
+    "url": "https://carbon.now.sh",
+    "domain": "carbon.now.sh",
+    "category": "design-media",
+    "tagline": "Turn code into clean, shareable images for posts, slides and documentation.",
+    "summary": "Carbon creates good looking images of source code. Paste a snippet, choose a theme and window style, and export a PNG or SVG. It is a favourite for posts on social media, blog headers and teaching slides, and it is MIT licensed open source.",
+    "detailedGuide": [
+      "Paste your code into the editor. Syntax highlighting is picked up from the language you select, and the preview updates as you type.",
+      "Open the settings panel to change the theme, font, padding, window controls and background. Use the colour picker to match your brand or blog.",
+      "Export as PNG or SVG, or copy the image straight to the clipboard. For a whole series, keep the same settings so every image in the set looks the same."
+    ],
+    "bestFor": "Bloggers, teachers and developers who share code snippets as images.",
+    "keyFeatures": [
+      "Open source under the MIT licence",
+      "Many themes, fonts and window styles",
+      "PNG and SVG export, or copy to clipboard",
+      "No account or install needed"
+    ],
+    "proTip": "Keep snippets under about 20 lines. Small code reads better in a feed, and the default padding makes long files look cramped.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "photopea",
+      "excalidraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "slug": "art-of-command-line",
+    "name": "The Art of Command Line",
+    "url": "https://github.com/jlevy/the-art-of-command-line",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A one page guide to the terminal skills that save you hours every week.",
+    "summary": "The Art of Command Line is a free GitHub guide for people who use Bash, PowerShell or zsh. It covers basics, everyday commands, file and data processing, debugging, useful one-liners and lesser known tools. It is one of the most starred learning repositories on GitHub and is translated into more than 15 languages.",
+    "detailedGuide": [
+      "Read the Basics and Everyday use sections first. They cover history, file navigation, find, xargs and process control, which covers most daily work.",
+      "Move to Processing files and data and System debugging when you need to filter logs, join files or track down why a service fails.",
+      "Keep the one-liners and the obscure but useful sections as a reference, and use the macOS or Windows notes when a command behaves differently on your system."
+    ],
+    "bestFor": "Beginners learning the terminal and experienced users who want a fast reference.",
+    "keyFeatures": [
+      "Free and open source under CC BY-SA 4.0",
+      "Translations in more than 15 languages",
+      "Sections for macOS and Windows specific tips",
+      "Short, copyable examples for every tip"
+    ],
+    "proTip": "Search the page with your browser instead of reading top to bottom. Look up the task you have now, such as finding large files, and learn that command well.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "free-programming-books",
+      "system-design-primer"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "url": "https://github.com/ollama/ollama",
+    "domain": "github.com",
+    "category": "ai-tools",
+    "tagline": "Run large language models on your own computer with one command.",
+    "summary": "Ollama is an open source tool that downloads and runs AI models locally on your machine. You get chat and coding models such as Llama, Gemma, Qwen and DeepSeek without sending your data to a cloud service. It runs on macOS, Windows and Linux, and it also serves a local API that other apps can use.",
+    "detailedGuide": [
+      "Install the app from the download page or with the package command for your system, then run ollama run with a model name to start chatting in the terminal.",
+      "Pick models by size and task. Small models run on laptops with little memory, while larger models need a strong GPU or more RAM. The model library lists the size of every option.",
+      "Point your own scripts or tools at the local API on port 11434 to use the same model from other software, and keep the models you use most so they load without a download."
+    ],
+    "bestFor": "Developers and privacy-focused users who want AI models on their own hardware.",
+    "keyFeatures": [
+      "Free and open source under the MIT licence",
+      "Local chat and coding models with no cloud account",
+      "One command to download and run each model",
+      "Local API that other apps can call",
+      "Works on macOS, Windows and Linux"
+    ],
+    "proTip": "Run ollama list to see what you already downloaded before pulling a new model. Deleting unused models frees several gigabytes.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "perplexity",
+      "notion"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "tinypng",
+    "name": "TinyPNG",
+    "url": "https://tinypng.com",
+    "domain": "tinypng.com",
+    "category": "design-media",
+    "tagline": "Shrink PNG, JPEG and WebP images without losing visible quality.",
+    "summary": "TinyPNG compresses images in the browser so pages and designs load faster. It reduces PNG and JPEG files by a large amount with little visible change, and it now handles WebP, AVIF and PDF output too. There is nothing to install and no account is needed for small batches.",
+    "detailedGuide": [
+      "Drop your images on the page. TinyPNG compresses each one and shows the old size, the new size and the saving, then you download them as a zip.",
+      "Use the settings to convert to WebP, AVIF or JPEG and to resize by width or percentage before download. This is the fastest way to make web-ready images.",
+      "For large sets or a build step, use the developer API or the Photoshop and Figma plugins so compression happens without manual uploads."
+    ],
+    "bestFor": "Web developers, bloggers and designers who need lighter image files fast.",
+    "keyFeatures": [
+      "Compresses PNG, JPEG, WebP and AVIF",
+      "Batch upload with one zip download",
+      "Resize and format conversion in the same step",
+      "Plugins for Photoshop and Figma",
+      "Free for small batches, paid plans for more"
+    ],
+    "proTip": "Convert photos to WebP and keep the same visual result at about half the size. Use PNG only for screenshots and flat graphics.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "squoosh",
+      "photopea"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "coding-interview-university",
+    "name": "Coding Interview University",
+    "url": "https://github.com/jwasham/coding-interview-university",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A free study plan that takes you from basics to confident technical interviews.",
+    "summary": "Coding Interview University is a GitHub study plan written by a developer who moved from a non-technical job into a software role at a large company. It lists topics in order, from data structures and algorithms to system design, with links to free videos, articles and practice problems. It is one of the most starred learning repositories on GitHub.",
+    "detailedGuide": [
+      "Start with the prerequisites section and pick one language for all exercises. Keep the language fixed so you practise the ideas and not new syntax.",
+      "Work through the plan in order. Each topic has a short reading list, a video and practice problems. Tick items off as you go instead of jumping ahead.",
+      "Use the final sections for mock interviews, resume notes and system design revision, and return to the checklists when a topic feels weak."
+    ],
+    "bestFor": "Self-taught developers and students preparing for software engineering interviews.",
+    "keyFeatures": [
+      "Free and open source under CC BY-SA 4.0",
+      "Ordered plan from arrays to system design",
+      "Free videos and articles for every topic",
+      "Checklists to track progress",
+      "Community translations in many languages"
+    ],
+    "proTip": "Study one topic a day and write the code by hand, without an editor autocomplete. Interviews are done on a whiteboard or a plain document.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "system-design-primer",
+      "freecodecamp"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "the-odin-project",
+    "name": "The Odin Project",
+    "url": "https://www.theodinproject.com",
+    "domain": "theodinproject.com",
+    "category": "learning-docs",
+    "tagline": "A free, full open-source curriculum that takes you from zero to job-ready web developer.",
+    "summary": "The Odin Project is a complete, community-built web development course that covers HTML, CSS, JavaScript, React, Node and databases in a fixed learning path. It links every topic to the best free articles, videos and documentation, and each section ends with a hands-on project you build yourself.",
+    "detailedGuide": [
+      "Sign up for a free account, pick the Foundations course, and work through the lessons in order: each one tells you exactly what to read or watch and ends with a small coding task.",
+      "After Foundations, choose the Full Stack JavaScript or Full Stack Ruby on Rails path; both mix theory with real builds like a landing page, a calculator, a weather app and a full-stack API project.",
+      "Join the Discord community when you get stuck, and publish finished projects on GitHub so your portfolio grows while you learn."
+    ],
+    "bestFor": "Self-taught beginners who want a structured, free path into web development.",
+    "keyFeatures": [
+      "Two complete paths: Full Stack JavaScript and Full Stack Ruby on Rails",
+      "Project-based lessons with GitHub submission and community code review",
+      "Free, open-source curriculum with no signup fees or upsells"
+    ],
+    "proTip": "Do not skip the projects even when a lesson feels easy: the portfolio you build is what hiring managers actually look at.",
+    "pricing": "Free",
+    "alternatives": [
+      "freecodecamp",
+      "roadmap-sh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "tldr-pages",
+    "name": "tldr pages",
+    "url": "https://tldr.sh",
+    "domain": "tldr.sh",
+    "category": "learning-docs",
+    "tagline": "Short, practical examples for command-line tools instead of long man pages.",
+    "summary": "tldr pages is a community-maintained collection of simplified help pages for command-line programs. Each page shows the handful of commands people actually use, with a one-line explanation for every example, and it works in the browser or straight from your terminal.",
+    "detailedGuide": [
+      "Open tldr.sh and type a command name such as tar, ffmpeg or git rebase to see five to ten common use cases with a short description of each.",
+      "Install the client on your own machine with npm install -g tldr, or use the community clients listed for Homebrew, pip, apt and other package managers, then run tldr <command> offline.",
+      "Every page has an edit link and a translate button; fixes and new language translations are welcome through the GitHub repository."
+    ],
+    "bestFor": "Developers and Linux users who need the right command fast, not the full manual.",
+    "keyFeatures": [
+      "Thousands of commands across many operating systems and languages",
+      "Examples with short explanations instead of dense manual text",
+      "Offline terminal clients plus translations in many languages"
+    ],
+    "proTip": "Run tldr --update regularly so your local pages match the newest commands and fixes.",
+    "pricing": "Free",
+    "alternatives": [
+      "devdocs",
+      "art-of-command-line"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "pomofocus",
+    "name": "Pomofocus",
+    "url": "https://pomofocus.io",
+    "domain": "pomofocus.io",
+    "category": "productivity",
+    "tagline": "A clean Pomodoro timer in the browser that tracks your focus sessions and tasks.",
+    "summary": "Pomofocus is a simple online Pomodoro timer with task lists, short and long breaks, and daily reports. It needs no install and keeps your settings and history in the browser, so you can start a focus session in seconds and see how much deep work you did.",
+    "detailedGuide": [
+      "Open pomofocus.io and press Start: the default cycle is 25 minutes of focus, a 5 minute short break, and a 15 minute long break after four rounds.",
+      "Add your tasks in the right-hand list and mark one as active so the timer records which task each session belongs to.",
+      "Check the Report tab for daily and weekly focus time, and adjust timer lengths, auto-start behaviour and sounds in Settings."
+    ],
+    "bestFor": "Students and remote workers who want a no-signup focus timer with simple stats.",
+    "keyFeatures": [
+      "Customisable Pomodoro, short break and long break lengths",
+      "Task list that records focus time per task",
+      "Daily and weekly focus reports with no account needed"
+    ],
+    "proTip": "Enable the browser notification in Settings so you hear the break alarm even when the tab is in the background.",
+    "pricing": "Free",
+    "alternatives": [
+      "notion"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "ihatepdf",
+    "name": "iHatePDF",
+    "url": "https://www.ihatepdf.cv",
+    "domain": "ihatepdf.cv",
+    "category": "pdf-tools",
+    "tagline": "60+ free PDF tools that run in your browser without uploading your files.",
+    "summary": "iHatePDF is a free PDF editor and toolkit built by an indie developer in Pune. It merges, splits, compresses, edits, OCRs and encrypts PDFs, and the work happens on your device in the browser, so files are never uploaded. There are no watermarks, no sign-up and no limits.",
+    "detailedGuide": [
+      "Open ihatepdf.cv, pick a tool such as Merge, Compress or Edit PDF, then drop your file in. The PDF is processed locally in your browser tab, not on a server.",
+      "Use Edit PDF to add text, shapes and notes, or Compress to shrink a large file with the in-browser compressor. OCR turns scanned pages into selectable text.",
+      "Download the result straight to your device. Because nothing is uploaded, private documents stay private and no account is needed."
+    ],
+    "bestFor": "Anyone who needs quick PDF edits or compression without uploading private documents.",
+    "keyFeatures": [
+      "60+ PDF tools including merge, split, compress, edit, OCR and encrypt",
+      "Runs fully in the browser so files never leave your device",
+      "No watermark, no sign-up and no daily limits",
+      "Works offline after the page has loaded"
+    ],
+    "proTip": "Add the site to your home screen, so you can edit PDFs even without internet.",
+    "pricing": "Free",
+    "alternatives": [
+      "ilovepdf",
+      "pdf24-tools"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "fileflorist",
+    "name": "File Florist",
+    "url": "https://fileflorist.com",
+    "domain": "fileflorist.com",
+    "category": "productivity",
+    "tagline": "Mac app that reads your files, renames them, and sorts them into neat folders.",
+    "summary": "File Florist is a Mac file organiser that looks inside your downloads, screenshots and documents instead of only at file names. It renames files by what they actually contain, sorts them into tidy folders, and lets you search by meaning. Every change can be undone.",
+    "detailedGuide": [
+      "Install File Florist on a Mac and point it at a folder such as Downloads or the Desktop. It reads the contents of each file and suggests clear names and groups.",
+      "Review the suggested names and folders, then apply them. Files are renamed and moved into folders that match their topic, type and date.",
+      "Search your library by meaning when you cannot remember a file name, and undo any change if a file lands in the wrong place."
+    ],
+    "bestFor": "Mac users whose Downloads and Desktop folders are full of badly named files.",
+    "keyFeatures": [
+      "Renames files by their contents, not just the file name",
+      "Sorts downloads, screenshots and documents into folders",
+      "Search files by meaning",
+      "Undo for every change",
+      "One-time purchase, no subscription"
+    ],
+    "proTip": "Start with one folder such as Downloads, check the results, and only then let it organise larger libraries.",
+    "pricing": "Paid",
+    "alternatives": [
+      "localsend"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "ihatefiles",
+    "name": "iHateFiles",
+    "url": "https://ihatefiles.com",
+    "domain": "ihatefiles.com",
+    "category": "free-utilities",
+    "tagline": "Convert images, video and audio in your browser with no upload and no size limit.",
+    "summary": "iHateFiles is a browser-based file converter from the maker of iHatePDF. It changes images, video and audio between common formats locally on your device, so files are not uploaded. There is no account, no watermark and no size limit beyond your device memory.",
+    "detailedGuide": [
+      "Open ihatefiles.com and drop a file onto the page, or pick the converter type such as image, video or audio.",
+      "Choose the format you need, from PNG, WebP, JPG and AVIF to MP4, WebM, MP3 and WAV, then start the conversion in the browser tab.",
+      "Download the converted file. For big videos, keep the tab open until the progress bar finishes."
+    ],
+    "bestFor": "Quick format changes without installing software or uploading files.",
+    "keyFeatures": [
+      "Image, video and audio converters in one page",
+      "Files are processed locally, never uploaded",
+      "No account, no watermark and no size limit",
+      "Free to use"
+    ],
+    "proTip": "Close other heavy tabs while converting a long video, so the browser has enough memory to finish.",
+    "pricing": "Free",
+    "alternatives": [
+      "squoosh",
+      "tinypng"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "rankhonestly",
+    "name": "RankHonestly",
+    "url": "https://rankhonestly.com",
+    "domain": "rankhonestly.com",
+    "category": "learning-docs",
+    "tagline": "A real case study and guide on growing a product to 250K users with search alone.",
+    "summary": "RankHonestly is a guide by indie developer Pranav Mailarpawar about how iHatePDF went from zero to more than 250,000 users using Google Search and no ads. It shares the data and the parts that failed, along with free browser tools and a paid book that covers the full method.",
+    "detailedGuide": [
+      "Start with the free case-study pages. They walk through the keywords, pages and changes that brought traffic, with real numbers from Google Search.",
+      "Use the free browser tools to check titles, descriptions and structured data on your own pages. They run locally and need no account.",
+      "Read the book if you want the whole method, from keyword research to page structure, and follow its chapters in order."
+    ],
+    "bestFor": "Indie builders and small site owners who want visitors from Google without paying for ads.",
+    "keyFeatures": [
+      "Real case study with traffic and click data",
+      "Free browser-based search tools",
+      "Paid book that covers the full method",
+      "Written by an indie developer"
+    ],
+    "proTip": "Read the free case study first and apply one change to your own site, instead of buying the book before you know the basics.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "ihatepdf"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "ilovepdf",
+    "name": "iLovePDF",
+    "url": "https://www.ilovepdf.com",
+    "domain": "ilovepdf.com",
+    "category": "pdf-tools",
+    "tagline": "Merge, split, compress and convert PDF files in your browser for free.",
+    "summary": "iLovePDF is one of the best-known online PDF toolkits. It merges, splits, compresses, rotates and unlocks PDFs, converts to and from Word, Excel and JPG, and adds signatures. Basic tools are free, with limits on file size and a paid plan for heavier use.",
+    "detailedGuide": [
+      "Open ilovepdf.com and choose a tool such as Merge PDF or Compress PDF, then upload your files.",
+      "Adjust options like page order or compression level, press the action button, and wait for the download link.",
+      "Sign in when you need bigger files and history. Desktop and mobile apps use the same account."
+    ],
+    "bestFor": "Everyday PDF jobs like merging assignments, shrinking files for email, and converting to Word.",
+    "keyFeatures": [
+      "More than 20 PDF tools in one place",
+      "Web, desktop and mobile apps",
+      "Free tier with a paid plan for large files",
+      "Signature and OCR tools"
+    ],
+    "proTip": "Use the Medium compression level before emailing a heavy PDF. It often cuts the size a lot and keeps text sharp.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "ihatepdf",
+      "smallpdf"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "smallpdf",
+    "name": "Smallpdf",
+    "url": "https://smallpdf.com",
+    "domain": "smallpdf.com",
+    "category": "pdf-tools",
+    "tagline": "A clean online PDF suite for editing, converting, compressing and signing.",
+    "summary": "Smallpdf brings PDF editing, conversion, compression and e-signing into one simple website. You can edit text directly in the browser, and the same account works on desktop and mobile. The free tier covers occasional tasks, while a paid plan removes the daily limits.",
+    "detailedGuide": [
+      "Open smallpdf.com and choose a tool from the home page, such as Edit PDF, Compress PDF or PDF to Word.",
+      "Upload your file, make the changes in the editor, and download the result.",
+      "Create a free account if you want your files kept between sessions and higher limits."
+    ],
+    "bestFor": "Students and office workers who want one tidy place for common PDF tasks.",
+    "keyFeatures": [
+      "PDF editor, converter, compressor and e-signature in one site",
+      "Clean interface that works on phone and desktop",
+      "Free tier with daily task limits",
+      "Paid plan for teams and unlimited work"
+    ],
+    "proTip": "The free tier limits how many tasks you can do per day, so group small edits into one file before uploading.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "ilovepdf",
+      "sejda-pdf"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "stirling-pdf",
+    "name": "Stirling PDF",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "domain": "github.com",
+    "category": "pdf-tools",
+    "tagline": "Open source PDF toolbox you can self-host, so files never leave your network.",
+    "summary": "Stirling PDF is an open source web app that packs dozens of PDF tools into one place: merge, split, compress, convert, OCR, redact, sign and more. You can run it on your own computer or server with Docker, so documents stay in your control. It is the most starred PDF project on GitHub.",
+    "detailedGuide": [
+      "Run it with Docker on your own machine or server, then open the web interface in your browser. No cloud account is needed.",
+      "Pick a tool from the home page, such as Merge, Split, Compress or OCR, upload the file and adjust the options before running it.",
+      "Use the pipeline feature to chain several steps into one button, and update the container now and then for new tools and fixes."
+    ],
+    "bestFor": "Teams and privacy-minded users who want a full PDF toolbox on their own hardware.",
+    "keyFeatures": [
+      "Open source under the MIT licence",
+      "Dozens of tools: merge, split, compress, OCR, redact and sign",
+      "Self-hosted with Docker, so files stay on your network",
+      "Pipeline mode to automate repeated tasks"
+    ],
+    "proTip": "Pin a version tag in your Docker command instead of latest, so an update never breaks your setup by surprise.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "ihatepdf",
+      "pdf24-tools"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "pdf24-tools",
+    "name": "PDF24 Tools",
+    "url": "https://tools.pdf24.org/en",
+    "domain": "tools.pdf24.org",
+    "category": "pdf-tools",
+    "tagline": "Free PDF tools with no limits, no watermarks and no registration.",
+    "summary": "PDF24 Tools offers a large set of free PDF utilities: merge, split, compress, convert, OCR, edit and protect. The site puts no limit on file count or size and adds no watermarks, and a free Windows desktop version works offline too.",
+    "detailedGuide": [
+      "Open tools.pdf24.org and pick a tool such as Merge PDF, Compress PDF or PDF to Word.",
+      "Add your files, change the options in the preview, and start the task. Files are removed from the servers after a short time.",
+      "Install the free Windows version from the same site if you need the tools offline or want to avoid uploads."
+    ],
+    "bestFor": "Users who need many PDF jobs without limits, watermarks or an account.",
+    "keyFeatures": [
+      "Many PDF tools, all free to use",
+      "No limits on file count or size and no watermarks",
+      "No registration needed",
+      "Free Windows desktop version for offline work"
+    ],
+    "proTip": "Use the desktop version for private documents. It runs the same tools without uploading anything.",
+    "pricing": "Free",
+    "alternatives": [
+      "ihatepdf",
+      "ilovepdf"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "sejda-pdf",
+    "name": "Sejda PDF",
+    "url": "https://www.sejda.com",
+    "domain": "sejda.com",
+    "category": "pdf-tools",
+    "tagline": "Browser PDF editor that handles editing, splitting, merging and conversion neatly.",
+    "summary": "Sejda PDF is an online toolkit with a clean editor for changing text, adding shapes and filling forms, plus tools to split, merge, compress and convert PDFs. Files are encrypted in transit and deleted from the servers after a short time.",
+    "detailedGuide": [
+      "Open sejda.com and choose a tool such as Edit PDF, Split PDF or PDF to JPG.",
+      "Upload your document and work in the browser editor. Changes show on the page as you make them.",
+      "Download the result. Free users can do several tasks a day, and the paid plan removes the limits."
+    ],
+    "bestFor": "Quick text edits and form filling in a PDF without installing software.",
+    "keyFeatures": [
+      "Editor for existing PDF text, shapes and forms",
+      "Merge, split, compress and convert tools",
+      "Files deleted from servers after a short time",
+      "Free tier with an hourly task limit"
+    ],
+    "proTip": "Use the desktop version for large files. The free web editor limits each document to a small number of pages per hour.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "smallpdf",
+      "pdfcandy"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "pdfgear",
+    "name": "PDFgear",
+    "url": "https://www.pdfgear.com",
+    "domain": "pdfgear.com",
+    "category": "pdf-tools",
+    "tagline": "Free PDF editor for Windows, Mac, iOS and Android with no sign-up.",
+    "summary": "PDFgear is a free PDF editor and reader that also has an online version. It edits existing text, adds notes and signatures, converts PDFs to Office formats, compresses and merges files. There is no account required and no watermark on the output.",
+    "detailedGuide": [
+      "Download PDFgear from pdfgear.com for Windows, Mac, iOS or Android, or use the online tools in the browser.",
+      "Open your PDF, click the text you want to change, and type. Use the toolbar to add comments, highlights and signatures.",
+      "Save or export the file. For a quick conversion, use the online tools on the same site."
+    ],
+    "bestFor": "People who want a free desktop PDF editor without subscriptions or sign-up.",
+    "keyFeatures": [
+      "Free editor with no account needed",
+      "Edit existing PDF text, add notes and sign",
+      "Convert PDFs to and from Office formats",
+      "Apps for Windows, macOS, iOS and Android"
+    ],
+    "proTip": "Use the desktop app for long documents. It works offline and stays faster than the browser tools.",
+    "pricing": "Free",
+    "alternatives": [
+      "ihatepdf",
+      "sejda-pdf"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "pdfcandy",
+    "name": "PDF Candy",
+    "url": "https://pdfcandy.com",
+    "domain": "pdfcandy.com",
+    "category": "pdf-tools",
+    "tagline": "90+ free online PDF tools for editing, converting and compressing files.",
+    "summary": "PDF Candy is a browser toolkit with more than 90 PDF tools, from editing text and converting to Word, Excel or JPG, to OCR, compression, merging and unlocking. Most tools are free with one task at a time, and a Windows desktop version works offline.",
+    "detailedGuide": [
+      "Open pdfcandy.com and pick a tool such as Edit PDF, PDF to Word or Compress PDF.",
+      "Upload your file, adjust the options, and press the start button.",
+      "Download the finished file. The free version allows one task at a time."
+    ],
+    "bestFor": "Doing occasional PDF conversions and edits without paying.",
+    "keyFeatures": [
+      "More than 90 PDF tools on one site",
+      "Free with no registration",
+      "OCR to turn scans into editable text",
+      "Windows desktop app for offline use"
+    ],
+    "proTip": "The free version processes one task at a time. Close the finished tab before starting the next file.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "pdf24-tools",
+      "ilovepdf"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "xodo",
+    "name": "Xodo",
+    "url": "https://xodo.com",
+    "domain": "xodo.com",
+    "category": "pdf-tools",
+    "tagline": "Read, edit, annotate and sign PDFs on web, desktop and mobile.",
+    "summary": "Xodo is a PDF viewer and editor that runs on the web and as an app on desktop and mobile. It lets you edit text, add notes, fill and sign forms, merge files and work on shared documents with others. Basic editing is free, with paid plans for teams.",
+    "detailedGuide": [
+      "Open xodo.com or install the app, then upload a PDF from your device or cloud drive.",
+      "Use the tools to edit text, highlight passages, add notes and fill forms. Changes save to your copy.",
+      "Share the file with a link when someone else needs to review or sign it."
+    ],
+    "bestFor": "Reviewing, annotating and signing PDFs across phone, tablet and computer.",
+    "keyFeatures": [
+      "Edit text, annotate and sign PDFs",
+      "Web, desktop and mobile apps",
+      "Share documents for review and signatures",
+      "Free basic tools with paid team plans"
+    ],
+    "proTip": "Use the phone app on the go to sign forms, and come back to the web or desktop app for bigger edits.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "pdfgear",
+      "ilovepdf"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "exiftool",
+    "name": "ExifTool",
+    "url": "https://exiftool.org",
+    "domain": "exiftool.org",
+    "category": "privacy-security",
+    "tagline": "Read and remove hidden metadata from photos, videos and audio files from the command line.",
+    "summary": "ExifTool by Phil Harvey is the standard free tool for reading and writing metadata such as EXIF, GPS location, IPTC, XMP and maker notes. It runs on Windows, Mac and Linux and can strip all hidden tags from many files at once.",
+    "detailedGuide": [
+      "Install ExifTool with Homebrew, apt or by placing the script on your PATH, then run exiftool followed by a file name to see every hidden tag.",
+      "Remove all metadata with exiftool -all= file.jpg. The original is kept as file.jpg_original, so nothing is lost by mistake.",
+      "Use -r to process a whole folder, or -ext jpg to limit it to one file type, then check the output again with exiftool to confirm the tags are gone."
+    ],
+    "bestFor": "Photographers, developers and anyone cleaning location and camera data before sharing files.",
+    "keyFeatures": [
+      "Reads and writes EXIF, GPS, XMP, IPTC and many more tag types",
+      "Free and open source with Windows, Mac and Linux builds",
+      "Batch mode for whole folders",
+      "Exact control over which tags to keep or remove"
+    ],
+    "proTip": "Run exiftool -all= on copies of your photos, because it also removes camera settings that some editing apps use to correct lens and colour.",
+    "pricing": "Free",
+    "alternatives": [
+      "exifcleaner",
+      "imageoptim"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "exifcleaner",
+    "name": "ExifCleaner",
+    "url": "https://exifcleaner.com",
+    "domain": "exifcleaner.com",
+    "category": "privacy-security",
+    "tagline": "Drag and drop photos, videos and PDFs to strip their metadata in one click.",
+    "summary": "ExifCleaner is a free desktop app that removes EXIF, GPS and other hidden metadata from images, videos and PDF files. It runs locally, works on Windows, Mac and Linux, and can clean a whole batch at once through a simple drag-and-drop window.",
+    "detailedGuide": [
+      "Download the app from exifcleaner.com and open it. There is nothing to set up.",
+      "Drag your photos, videos or PDF files into the window. They are processed on your own computer, not uploaded.",
+      "Cleaned files are saved next to the originals with a clean suffix, so you can compare before and after."
+    ],
+    "bestFor": "People who want to clean location data from photos without learning a command line.",
+    "keyFeatures": [
+      "Removes EXIF, GPS and other metadata from images, videos and PDFs",
+      "Free and open source under the MIT licence",
+      "Works on Windows, macOS and Linux",
+      "Batch mode with drag and drop"
+    ],
+    "proTip": "Clean photos before posting them on classifieds or social media, so home GPS coordinates do not travel with the picture.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "exiftool",
+      "imageoptim"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "imageoptim",
+    "name": "ImageOptim",
+    "url": "https://imageoptim.com/mac",
+    "domain": "imageoptim.com",
+    "category": "privacy-security",
+    "tagline": "Mac app that compresses images and strips hidden metadata at the same time.",
+    "summary": "ImageOptim is a free open source Mac app that shrinks PNG, JPEG and GIF files without visible quality loss. At the same time it removes EXIF, GPS and other hidden metadata, so your shared images are smaller and cleaner.",
+    "detailedGuide": [
+      "Download ImageOptim for Mac and drag images or a folder onto its window.",
+      "It runs several compression tools in order and removes hidden metadata such as GPS location. The savings are shown next to each file.",
+      "Keep the originals in a separate folder, because ImageOptim replaces the files you drop in."
+    ],
+    "bestFor": "Mac users and web developers who want smaller, privacy-clean images before upload.",
+    "keyFeatures": [
+      "Open source under the GPL licence",
+      "Shrinks files with no visible quality loss",
+      "Removes EXIF, GPS and other metadata",
+      "Batch drag and drop on macOS"
+    ],
+    "proTip": "Turn on Lossless in Preferences if you cannot accept any change to pixel values, such as for design mockups.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "squoosh",
+      "exifcleaner"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "metadata-cleaner",
+    "name": "Metadata Cleaner",
+    "url": "https://gitlab.com/rmnvgr/metadata-cleaner",
+    "domain": "gitlab.com",
+    "category": "privacy-security",
+    "tagline": "Open source desktop app that shows and removes metadata from many file types.",
+    "summary": "Metadata Cleaner is a GNOME app that shows what hidden data a file carries and then removes it, using the mat2 library under the hood. It handles photos, videos, PDFs, Office documents and audio, and runs fully offline on Linux.",
+    "detailedGuide": [
+      "Install Metadata Cleaner from Flathub on Linux, then open it and add the files you want to check.",
+      "The window lists the metadata found in each file, like author, software, dates and GPS location. Press Clean to make a cleaned copy.",
+      "Use the settings to choose whether the cleaned file replaces the original or sits beside it with a suffix."
+    ],
+    "bestFor": "Linux users and writers who share documents and photos and want hidden data gone.",
+    "keyFeatures": [
+      "Free and open source under GPL-3.0",
+      "Powered by mat2, a well-tested metadata removal library",
+      "Works on images, videos, PDFs and Office files",
+      "Runs offline with no upload"
+    ],
+    "proTip": "Check PDFs before sending them to clients. Office and PDF files often still list the author name and the original file path.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "exiftool",
+      "exifcleaner"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "exifremove",
+    "name": "ExifRemove",
+    "url": "https://www.exifremove.com",
+    "domain": "exifremove.com",
+    "category": "privacy-security",
+    "tagline": "Remove EXIF and GPS data from JPEG photos right in your browser.",
+    "summary": "ExifRemove strips EXIF, GPS and other embedded metadata from JPEG photos on your own device. It can clean several photos at once and download them one by one or as a ZIP, and nothing is uploaded to a server.",
+    "detailedGuide": [
+      "Open exifremove.com and select one or more JPEG photos from your device.",
+      "The site shows the metadata it found and removes it in your browser, without uploading the pictures.",
+      "Download the cleaned photos one at a time or as a single ZIP file."
+    ],
+    "bestFor": "Quick privacy cleanup of phone photos before sharing them online.",
+    "keyFeatures": [
+      "Removes EXIF, GPS and other metadata from JPEG photos",
+      "No uploads, processing stays in the browser",
+      "Batch mode with ZIP download",
+      "Free to use"
+    ],
+    "proTip": "Clean photos before sending them to marketplaces or in chats. Camera and location tags are often included without any sign on your phone.",
+    "pricing": "Free",
+    "alternatives": [
+      "exifcleaner",
+      "exiftool"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "scrambled-exif",
+    "name": "Scrambled Exif",
+    "url": "https://f-droid.org/packages/com.jarsilio.android.scrambledeggsif/",
+    "domain": "f-droid.org",
+    "category": "privacy-security",
+    "tagline": "Android app that strips location and camera data before you share a photo.",
+    "summary": "Scrambled Exif is a free open source Android app that removes metadata from pictures before you send them. You share a photo to Scrambled Exif instead of the target app, it strips the tags, and then opens the normal share menu with the cleaned copy.",
+    "detailedGuide": [
+      "Install Scrambled Exif from F-Droid. It appears in the Android share menu as Scrambled Exif.",
+      "When you want to share a photo, share it to Scrambled Exif first. The app removes EXIF tags like GPS location and camera model.",
+      "The cleaned picture then opens in the usual share menu, so you pick the app you actually wanted."
+    ],
+    "bestFor": "Android users who send photos from their phone and do not want to reveal where they were taken.",
+    "keyFeatures": [
+      "Free and open source Android app",
+      "Removes GPS, camera and other EXIF tags",
+      "Works from the normal share menu",
+      "Cleaning happens on the phone, with no upload"
+    ],
+    "proTip": "Share the photo to Scrambled Exif first, then choose WhatsApp or Instagram from the menu that opens next.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "exifcleaner",
+      "exifremove"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "miro",
+    "name": "Miro",
+    "url": "https://miro.com",
+    "domain": "miro.com",
+    "category": "productivity",
+    "tagline": "Online whiteboard for brainstorming, planning and drawing diagrams together.",
+    "summary": "Miro is a collaborative whiteboard where teams brainstorm, build flowcharts, plan sprints and run workshops on an endless canvas. It includes templates, sticky notes, voting and timer tools, and free boards cover small teams.",
+    "detailedGuide": [
+      "Create a free Miro account and start a new board from a template, such as brainstorming, kanban or flowchart.",
+      "Invite people with a link. Everyone can add sticky notes, draw arrows and comment on the same canvas at once.",
+      "Use the timer and voting tools in a workshop, then export the board as PDF or image when it is done."
+    ],
+    "bestFor": "Remote team workshops, planning sessions and big visual diagrams.",
+    "keyFeatures": [
+      "Endless shared canvas with real-time editing",
+      "Templates for workshops, roadmaps and diagrams",
+      "Sticky notes, voting, timer and reactions",
+      "Free plan for small teams"
+    ],
+    "proTip": "Zoom out and use frames to divide a big workshop into clear sections, so people can jump to the part they need.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "figjam",
+      "mural"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "figjam",
+    "name": "FigJam",
+    "url": "https://www.figma.com/figjam/",
+    "domain": "figma.com",
+    "category": "productivity",
+    "tagline": "Figma's collaborative whiteboard for brainstorms, diagrams and team workshops.",
+    "summary": "FigJam is a shared whiteboard from the makers of Figma. Teams sketch ideas with sticky notes, draw diagrams, add stickers and run meetings with a built-in timer and music, all in real time in the browser.",
+    "detailedGuide": [
+      "Sign in with a free Figma account and create a new FigJam board.",
+      "Use sticky notes and shapes to collect ideas, then connect them with lines to build a flow or a map.",
+      "Share the board link with your team, and use the timer, music and voting tools to run a quick workshop."
+    ],
+    "bestFor": "Design and product teams that already use Figma and want a matching whiteboard.",
+    "keyFeatures": [
+      "Real-time collaborative board in the browser",
+      "Sticky notes, shapes, connectors and stickers",
+      "Built-in timer, music and voting for meetings",
+      "Free plan with limited boards"
+    ],
+    "proTip": "Press T to start a timer before a brainstorm. Short rounds keep the ideas flowing and stop one person from filling the board.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "miro",
+      "excalidraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "mural",
+    "name": "Mural",
+    "url": "https://www.mural.co",
+    "domain": "mural.co",
+    "category": "productivity",
+    "tagline": "Visual workspace for team workshops, journey maps and planning sessions.",
+    "summary": "Mural is a collaborative whiteboard focused on team workshops and design thinking. It offers guided templates for brainstorming, retrospectives and journey maps, plus voting, timers and integrations with tools like Slack and Microsoft Teams.",
+    "detailedGuide": [
+      "Create a free Mural account and pick a template, such as a retrospective or a journey map.",
+      "Invite your team and add notes, shapes and images. A facilitator can run the session with timers and voting.",
+      "Summarise the results in the same board and export it as PDF or image for sharing."
+    ],
+    "bestFor": "Facilitated workshops, retrospectives and design-thinking sessions.",
+    "keyFeatures": [
+      "Guided workshop templates",
+      "Facilitation tools: timers, voting and private mode",
+      "Integrations with Slack and Microsoft Teams",
+      "Free plan with a few boards"
+    ],
+    "proTip": "Turn on Private Mode during a brainstorm, so notes stay hidden until everyone has added their ideas.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "miro",
+      "figjam"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "whiteboard-fi",
+    "name": "Whiteboard.fi",
+    "url": "https://whiteboard.fi",
+    "domain": "whiteboard.fi",
+    "category": "productivity",
+    "tagline": "Free online whiteboard where a teacher sees every student's board live.",
+    "summary": "Whiteboard.fi gives every student their own private whiteboard while the teacher watches the whole class from one view. It is free, needs no account for students, and works in any browser, so it is popular for quick checks in class and remote lessons.",
+    "detailedGuide": [
+      "Create a free teacher room at whiteboard.fi and share the room code or link with students.",
+      "Students join from any device and draw on their own board. The teacher view shows every board at once.",
+      "Push an image or question to all boards, then open a student board to give feedback in real time."
+    ],
+    "bestFor": "Teachers running quick checks, quizzes and drawing tasks in class or online.",
+    "keyFeatures": [
+      "One private board per student with a live class view",
+      "No account needed for students",
+      "Push an image to every student board",
+      "Works in any browser on any device"
+    ],
+    "proTip": "Use the push image button to show a diagram and ask students to label it, instead of typing the question in every board.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "miro",
+      "tldraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "wbo",
+    "name": "WBO",
+    "url": "https://wbo.ophir.dev",
+    "domain": "wbo.ophir.dev",
+    "category": "productivity",
+    "tagline": "Free open source whiteboard for drawing together on one shared board.",
+    "summary": "WBO is a simple open source online whiteboard. Share a link and everyone in the room can draw, write text and paste images on the same board in real time. It is free, needs no account, and can be self-hosted.",
+    "detailedGuide": [
+      "Open wbo.ophir.dev and create a new board. Share the board link with the people you want to draw with.",
+      "Use the tools on the left to draw, add text or import an image. Every change appears on all screens at once.",
+      "Download the board as a PNG from the menu when you are done, or run your own copy from the GitHub source."
+    ],
+    "bestFor": "Quick shared drawing without signing up for a big team tool.",
+    "keyFeatures": [
+      "Free and open source under the AGPL licence",
+      "Real-time shared boards with a link",
+      "No account needed to start",
+      "Can be self-hosted on your own server"
+    ],
+    "proTip": "Use a new board for each topic. Old boards stay reachable by their link, so a fresh one keeps the drawing clean.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "excalidraw",
+      "miro"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "url": "https://huggingface.co",
+    "domain": "huggingface.co",
+    "category": "ai-tools",
+    "tagline": "Run and share open AI models, datasets and demo apps in the browser.",
+    "summary": "Hugging Face is the largest public hub for open machine learning models, datasets and demo apps. You can try thousands of models in browser spaces without writing code, and download or host your own models and datasets for free.",
+    "detailedGuide": [
+      "Start with the Models tab and search for a task like text generation, speech or image segmentation. Each model page explains what it does and gives sample code you can copy.",
+      "Open the Spaces tab to try working demo apps in your browser. Many spaces run small models on free CPU, so you can test an idea before you set up any hardware.",
+      "To publish your own work, create a free account, make a repository, and push files with git or the web uploader. Dataset and model pages come with an automatic API card you can use from Python in one line."
+    ],
+    "bestFor": "Developers and students who want open AI models and ready demo apps",
+    "keyFeatures": [
+      "Thousands of open models with sample code",
+      "Free browser demo apps in Spaces",
+      "Public datasets with a hosted API",
+      "Free account for hosting model and dataset repos"
+    ],
+    "proTip": "Append /chat to a model repo URL to open its chat page when the model supports conversation.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "ollama",
+      "perplexity"
+    ],
+    "featured": true,
+    "addedAt": "2026-12-16",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "url": "https://www.figma.com",
+    "domain": "figma.com",
+    "category": "design-media",
+    "tagline": "Design and prototype in the browser with a team, free for personal work.",
+    "summary": "Figma is a browser based design tool for interfaces, diagrams and prototypes. Everything saves in the cloud, so a link is enough to share a design and many people can edit the same file at the same time.",
+    "detailedGuide": [
+      "Create a free account, click New design, and pick a frame size for a phone screen or a website. Draw with the shape, text and pen tools, or copy a starter from the community.",
+      "Use components and auto layout to build parts that you can reuse. Turn a frame into a prototype and press Play to click through your screens without any coding.",
+      "Share a view only link when you only need feedback, and use the export panel to get PNG, SVG or PDF files. The free plan allows three collaborative files and unlimited personal drafts."
+    ],
+    "bestFor": "UI designers, students and teams who need shared browser based design files",
+    "keyFeatures": [
+      "Real time multiplayer editing",
+      "Components and auto layout",
+      "Clickable prototypes from static frames",
+      "Large community file library"
+    ],
+    "proTip": "Press K in a file to open the quick search and jump to any frame or component by name.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "photopea",
+      "figjam",
+      "miro"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-16",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "slug": "the-algorithms",
+    "name": "The Algorithms",
+    "url": "https://github.com/TheAlgorithms/Python",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Open source code for classic algorithms and data structures in many languages.",
+    "summary": "The Algorithms is a large collection of algorithm and data structure implementations written by the community. Each entry is short, commented and tested, which makes it a practical reference while you study for exams or interviews.",
+    "detailedGuide": [
+      "Open the repository and browse the folders by topic, for example sorts, graphs or dynamic programming. Every file is a full runnable example in that language, not a snippet.",
+      "Look for the same algorithm in other languages through the organisation page, so you can compare how Python and C++ approach the same idea.",
+      "Run a file locally with your language runtime to see the output, or read the tests included next to it. The MIT licence lets you copy code into your own projects with attribution."
+    ],
+    "bestFor": "Students preparing for exams or interviews who learn from working code",
+    "keyFeatures": [
+      "Hundreds of commented algorithm implementations",
+      "Same algorithm in many languages",
+      "Tests next to the code",
+      "MIT licence, free to reuse"
+    ],
+    "proTip": "Use GitHub code search inside the organisation with a function name to find the exact algorithm fast.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "coding-interview-university",
+      "system-design-primer",
+      "free-programming-books"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-16",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "slug": "khan-academy",
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org",
+    "domain": "khanacademy.org",
+    "category": "learning-docs",
+    "tagline": "Free courses and practice exercises in maths, science, computing and more.",
+    "summary": "Khan Academy is a non-profit learning platform with structured video lessons and practice questions across school and college subjects. It is free, works in the browser and tracks your progress so you can pick up where you left off.",
+    "detailedGuide": [
+      "Create a free account, or open the course list directly and pick a subject like Algebra, Physics or Computing. Each course is split into small units with short videos and quizzes.",
+      "Work through the practice exercises after every few videos. Wrong answers show step-by-step hints, and the dashboard shows which skills you have mastered and which need another try.",
+      "Use the search bar to jump to a single topic before an exam, and check the Paid or free courses page for test prep such as SAT and AP practice."
+    ],
+    "bestFor": "Students and self-learners who want free structured lessons with practice",
+    "keyFeatures": [
+      "Free video lessons for maths, science and computing",
+      "Practice exercises with hints and progress tracking",
+      "Test prep for SAT and other exams",
+      "Run by a non-profit, no ads"
+    ],
+    "proTip": "Open the course map on the dashboard and mark skills as mastered to see exactly what is left before an exam.",
+    "pricing": "Free",
+    "alternatives": [
+      "freecodecamp",
+      "the-odin-project",
+      "the-algorithms"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "url": "https://bitwarden.com",
+    "domain": "bitwarden.com",
+    "category": "privacy-security",
+    "tagline": "Open source password manager that stores and fills logins across devices.",
+    "summary": "Bitwarden is an open source password manager with browser extensions, mobile apps and a web vault. The free plan covers unlimited passwords for one user and syncs across all your devices, which makes it an easy way to stop reusing logins.",
+    "detailedGuide": [
+      "Create an account on the website and set a strong master password. Save your recovery key somewhere safe, because the master password is the key to your vault.",
+      "Install the browser extension or mobile app, then import passwords from your browser's saved list or a CSV from another manager.",
+      "Turn on two-step login for the account, and use the built-in generator to create and autofill unique passwords for each site."
+    ],
+    "bestFor": "Anyone who wants unique passwords on every site without paying first",
+    "keyFeatures": [
+      "Unlimited passwords on the free plan",
+      "Browser extensions and mobile apps",
+      "Password generator and autofill",
+      "Open source code audited by third parties",
+      "Self-hosting option for advanced users"
+    ],
+    "proTip": "Use the Send feature to share a password or note with someone as a link that expires after one view or a set time.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "have-i-been-pwned",
+      "metadata-cleaner",
+      "scrambled-exif"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "gimp",
+    "name": "GIMP",
+    "url": "https://www.gimp.org",
+    "domain": "gimp.org",
+    "category": "design-media",
+    "tagline": "Free open source image editor for photo retouching and graphic design.",
+    "summary": "GIMP is a free desktop image editor available for Windows, macOS and Linux. It offers layers, masks, filters and a scripting interface, so it works as a free alternative to paid photo editors for editing photos, thumbnails and graphics.",
+    "detailedGuide": [
+      "Download the installer for your operating system from the site and install it. The first launch opens an empty image window with the toolbox on the left.",
+      "Open your photo with File and Open, then edit with layers and tools from the Colors, Filters and Layer menus. Save your work as an XCF file to keep layers editable.",
+      "When you are done, export to PNG, JPG or WebP from File and Export As. Plugins and scripts under Filters let you automate repeated edits."
+    ],
+    "bestFor": "Creators who need a free desktop photo editor with layers and masks",
+    "keyFeatures": [
+      "Layers, masks and retouching tools",
+      "Free and open source (GPL licence)",
+      "Available on Windows, macOS and Linux",
+      "Plugin and script support for automation"
+    ],
+    "proTip": "Use the built-in Batch mode from the console to apply the same resize or format conversion to a whole folder of images.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "photopea",
+      "squoosh",
+      "imageoptim"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL Translate",
+    "url": "https://www.deepl.com",
+    "domain": "deepl.com",
+    "category": "productivity",
+    "tagline": "Fast translation tool with natural-sounding output in 30+ languages.",
+    "summary": "DeepL translates text, documents and web pages between many languages. Its output often reads more naturally than other translators, and the free tier needs no account for quick text translations.",
+    "detailedGuide": [
+      "Open the translator page, paste or type your text in the left box and pick the target language on the right. The translation appears as you type.",
+      "Switch to the Documents tab to upload a Word or PDF file and get a translated copy that keeps the original layout.",
+      "Use DeepL Write to polish English or German sentences for grammar and tone, and install the browser extension to translate pages without leaving them."
+    ],
+    "bestFor": "Students, writers and workers who translate text or documents daily",
+    "keyFeatures": [
+      "Text and document translation",
+      "Natural phrasing in 30+ languages",
+      "DeepL Write for grammar and tone",
+      "Browser extension and desktop apps"
+    ],
+    "proTip": "Click any translated word to see other choices and pick the tone that fits your message before copying it.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "perplexity",
+      "notion",
+      "hugging-face"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "slug": "proton-mail",
+    "name": "Proton Mail",
+    "url": "https://proton.me",
+    "domain": "proton.me",
+    "category": "privacy-security",
+    "tagline": "Encrypted email and private apps from a Swiss company.",
+    "summary": "Proton Mail is an email service with end-to-end encryption and no ads. The same account also gives you Proton Drive for encrypted file storage, Proton VPN and Proton Pass, which makes it a private replacement for Google or Microsoft accounts.",
+    "detailedGuide": [
+      "Sign up for a free Proton Mail address on the website and choose a password. The free plan includes 1 GB of storage and one alias address.",
+      "Send and read mail in the web app or install the mobile app. Emails between Proton users are end-to-end encrypted automatically.",
+      "Turn on two-factor authentication in security settings, and use Proton Drive from the same account to store files that only you can open."
+    ],
+    "bestFor": "People who want private email without ads or tracking",
+    "keyFeatures": [
+      "End-to-end encrypted email",
+      "Free plan with 1 GB storage",
+      "Proton Drive encrypted file storage",
+      "Swiss privacy laws, open source apps"
+    ],
+    "proTip": "Set a password-protected message expiry for sensitive emails so the recipient cannot forward or keep the message.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "bitwarden",
+      "have-i-been-pwned",
+      "metadata-cleaner"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "slug": "obs-studio",
+    "name": "OBS Studio",
+    "url": "https://obsproject.com",
+    "domain": "obsproject.com",
+    "category": "design-media",
+    "tagline": "Free open source app for screen recording and live streaming.",
+    "summary": "OBS Studio records your screen, webcam and audio, and streams to YouTube, Twitch and other services. It is free, open source and runs on Windows, macOS and Linux, with scenes and sources that let you switch layouts during a stream.",
+    "detailedGuide": [
+      "Download and install OBS Studio for your system. On first launch, the auto-configuration wizard picks good settings for your screen and internet speed.",
+      "Add sources from the Sources panel, such as Display Capture for the screen, Window Capture for one app, or Video Capture Device for a webcam. Arrange them in the preview.",
+      "Click Start Recording to save a local video, or set a stream key in Settings and click Start Streaming. Use Studio Mode to prepare the next scene before showing it."
+    ],
+    "bestFor": "Creators who record tutorials, gameplay or live streams",
+    "keyFeatures": [
+      "Screen, webcam and audio recording",
+      "Live streaming to YouTube and Twitch",
+      "Scenes and sources for layout switching",
+      "Free and open source (GPL licence)"
+    ],
+    "proTip": "Create separate scenes for Intro, Gameplay and Ending, and switch with a hotkey so you never show your desktop during a stream.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "gimp",
+      "photopea",
+      "figma"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "slug": "overleaf",
+    "name": "Overleaf",
+    "url": "https://www.overleaf.com",
+    "domain": "overleaf.com",
+    "category": "productivity",
+    "tagline": "Online LaTeX editor with live preview and ready-made templates.",
+    "summary": "Overleaf is a browser-based editor for LaTeX documents such as theses, research papers and resumes. You write on the left, see the formatted PDF on the right, and the free plan lets one collaborator edit with you in real time.",
+    "detailedGuide": [
+      "Create a free account and start a new project from a template, such as a resume or an IEEE paper. The template sets up the document structure for you.",
+      "Edit the text and commands in the left panel. The PDF preview on the right updates as you type, and errors show next to the line that caused them.",
+      "Invite a collaborator from the Share button to write together, or download the compiled PDF and source files when you are done."
+    ],
+    "bestFor": "Students and researchers writing papers, theses or resumes in LaTeX",
+    "keyFeatures": [
+      "Live LaTeX preview in the browser",
+      "Templates for papers, theses and resumes",
+      "Real-time collaboration on the free plan",
+      "Download PDF and source files"
+    ],
+    "proTip": "Use the History panel to restore any earlier version of your document after an accidental edit.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "notion",
+      "devdocs",
+      "proton-mail"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-19",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "slug": "tor-browser",
+    "name": "Tor Browser",
+    "url": "https://www.torproject.org",
+    "domain": "torproject.org",
+    "category": "privacy-security",
+    "tagline": "Free browser that hides your IP address and browsing history.",
+    "summary": "Tor Browser is a free browser built on Firefox that routes your traffic through the Tor network so websites cannot easily see who you are or where you connect from. It also blocks trackers by default and clears your browsing data when you close it.",
+    "detailedGuide": [
+      "Download Tor Browser for Windows, macOS, Linux or Android from the site and verify the download signature if you want extra safety.",
+      "Open the browser and click Connect. Each session uses a new route, so your real IP address is not shown to websites.",
+      "Use the shield menu to raise the security level on sites you do not trust, and avoid logging into personal accounts if you want to stay anonymous."
+    ],
+    "bestFor": "People who want private browsing on untrusted networks or sites",
+    "keyFeatures": [
+      "Routes traffic through the Tor network",
+      "Blocks trackers by default",
+      "Clears history when the browser closes",
+      "Free and open source, runs on desktop and Android"
+    ],
+    "proTip": "Use the .onion address of a site when it offers one. It stays inside the Tor network and works even when the normal site is blocked.",
+    "pricing": "Free",
+    "alternatives": [
+      "proton-mail",
+      "bitwarden",
+      "have-i-been-pwned"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-19",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "slug": "vlc",
+    "name": "VLC Media Player",
+    "url": "https://www.videolan.org",
+    "domain": "videolan.org",
+    "category": "free-utilities",
+    "tagline": "Free open source player that opens almost any video or audio file.",
+    "summary": "VLC Media Player plays nearly every video and audio format without extra codecs, including MKV, MP4, AVI and damaged or partially downloaded files. It is free, open source and available on Windows, macOS, Linux and Android.",
+    "detailedGuide": [
+      "Download VLC for your device from the site and install it. Then open any file with File and Open, or simply drag the file onto the window.",
+      "Use the Playback menu to change speed, add subtitles or loop a section. The Audio and Video menus let you adjust equaliser settings and filters.",
+      "Open the Media menu and choose Convert or Stream to change a video's format or save a stream to a file."
+    ],
+    "bestFor": "Anyone who needs a reliable player for any media format",
+    "keyFeatures": [
+      "Plays almost every video and audio format",
+      "Works on Windows, macOS, Linux and Android",
+      "Subtitle sync and playback speed control",
+      "Free and open source (GPL licence)"
+    ],
+    "proTip": "Press the bracket keys to change playback speed in small steps, and use the Convert feature to turn a video into MP3 audio.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "imageoptim",
+      "localsend",
+      "squoosh"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-19",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "slug": "project-gutenberg",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org",
+    "domain": "gutenberg.org",
+    "category": "learning-docs",
+    "tagline": "Over 75,000 free classic books to read online or download.",
+    "summary": "Project Gutenberg is the oldest free digital library, offering more than 75,000 public domain books as plain text, EPUB and Kindle files. You can read classics, history, science and philosophy without an account or a paywall.",
+    "detailedGuide": [
+      "Open the site and use the search box or browse by author, title, language or topic. Popular picks such as Pride and Prejudice or The Art of War are on the first pages.",
+      "Each book page offers several download formats. Choose EPUB for most readers and phones, Kindle format for a Kindle device, or read the HTML version straight in the browser.",
+      "Use the Bookshelves section to find curated lists by subject, and the offline catalogs if you want to download many books at once for a long trip."
+    ],
+    "bestFor": "Readers who want free classic books and students looking for public domain texts",
+    "keyFeatures": [
+      "Over 75,000 public domain books",
+      "EPUB, Kindle, plain text and HTML downloads",
+      "No account and no ads",
+      "Curated bookshelves by topic"
+    ],
+    "proTip": "Search the full text of all books from the search page, so you can find a quote even when you do not know which book it comes from.",
+    "pricing": "Free",
+    "alternatives": [
+      "free-programming-books",
+      "khan-academy",
+      "openstreetmap"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "json-crack",
+    "name": "JSON Crack",
+    "url": "https://jsoncrack.com",
+    "domain": "jsoncrack.com",
+    "category": "free-utilities",
+    "tagline": "Turn messy JSON into a clear interactive diagram in seconds.",
+    "summary": "JSON Crack converts JSON, YAML, CSV and XML data into an interactive graph you can expand, search and export. It runs in the browser and helps you understand large configs, API responses and data files at a glance.",
+    "detailedGuide": [
+      "Paste your JSON into the editor on the home page. The diagram updates as you type, with each key shown as a node.",
+      "Use the search box and the collapse controls to focus on one branch of a big file. Click a node to see its value and path.",
+      "Export the graph as an image or a PDF, or share a link to the data so a teammate can open the same view."
+    ],
+    "bestFor": "Developers reading API responses, config files and large data sets",
+    "keyFeatures": [
+      "JSON, YAML, CSV, XML and TOON input",
+      "Interactive graph with search and collapse",
+      "Image and PDF export",
+      "Works offline as a desktop app and has a VS Code extension"
+    ],
+    "proTip": "Paste a minified API response straight in. The graph makes nested objects readable without any manual formatting.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "mermaid-live",
+      "excalidraw",
+      "regex101"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "project-based-learning",
+    "name": "Project Based Learning",
+    "url": "https://github.com/practical-tutorials/project-based-learning",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Hundreds of free tutorials that teach coding by building real projects.",
+    "summary": "Project Based Learning is a curated GitHub list of tutorials where you build a real app, game, compiler or clone instead of watching lessons. Tutorials are grouped by language and cover Python, JavaScript, C, Go, Rust and more.",
+    "detailedGuide": [
+      "Open the repository and use the table of contents to jump to the language you want to learn.",
+      "Pick a project that interests you, such as building a search engine, a text editor or a small game. Each link goes to a free step by step tutorial.",
+      "Fork the repository and add a tutorial you liked. The project accepts pull requests, which is a simple first open source contribution."
+    ],
+    "bestFor": "Self taught developers who learn best by building real things",
+    "keyFeatures": [
+      "Tutorials grouped by programming language",
+      "Free links to full project tutorials",
+      "Beginner to advanced projects",
+      "MIT licensed and open to contributions"
+    ],
+    "proTip": "Start with a project you would actually use. Finishing one small tool teaches more than three unfinished big ones.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "the-odin-project",
+      "freecodecamp",
+      "coding-interview-university"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "mit-opencourseware",
+    "name": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu",
+    "domain": "mit.edu",
+    "category": "learning-docs",
+    "tagline": "Free MIT course materials, lectures and exams for over 2,500 courses.",
+    "summary": "MIT OpenCourseWare publishes the teaching materials of thousands of MIT courses for free, including lecture notes, problem sets, exams and video lectures. You can follow a full course on your own schedule without enrolling or paying.",
+    "detailedGuide": [
+      "Search by topic, course number or department on the home page, then open a course to see its syllabus and list of materials.",
+      "Download lecture notes and problem sets from the course page, and watch recorded lectures where the course offers video.",
+      "Use the course syllabus to plan your study week by week, and check the exams section to test yourself before moving on."
+    ],
+    "bestFor": "Students and self learners who want real university course material for free",
+    "keyFeatures": [
+      "Materials for over 2,500 MIT courses",
+      "Lecture videos, notes, problem sets and exams",
+      "Free with no sign up",
+      "Search and browse by department"
+    ],
+    "proTip": "Start from the course syllabus, not the video list. It shows the correct order and which readings go with each lecture.",
+    "pricing": "Free",
+    "alternatives": [
+      "khan-academy",
+      "freecodecamp",
+      "the-odin-project"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-21",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "slug": "cloudconvert",
+    "name": "CloudConvert",
+    "url": "https://cloudconvert.com",
+    "domain": "cloudconvert.com",
+    "category": "free-utilities",
+    "tagline": "Convert files between more than 200 formats without installing anything.",
+    "summary": "CloudConvert changes documents, images, audio, video, spreadsheets and ebooks from one format to another in the browser. It handles common jobs such as PDF to Word, MP4 to MP3 and HEIC to JPG, and it keeps a free daily allowance for light users.",
+    "detailedGuide": [
+      "Choose the format you have and the format you want, then upload the file. The converter picks a suitable engine automatically.",
+      "Use the options panel to set quality, resolution or page range before you start the conversion.",
+      "Download the result, or connect Google Drive, Dropbox or OneDrive to read and save files directly there."
+    ],
+    "bestFor": "Anyone who needs a quick file conversion and does not want to install software",
+    "keyFeatures": [
+      "Over 200 supported file formats",
+      "Batch conversion of many files",
+      "Direct links to Google Drive and Dropbox",
+      "Free daily conversion minutes"
+    ],
+    "proTip": "For a large batch, zip the folder and upload the zip. CloudConvert can unpack it and convert every file inside.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "ilovepdf",
+      "squoosh",
+      "pdf24-tools"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-21",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "slug": "cryptomator",
+    "name": "Cryptomator",
+    "url": "https://cryptomator.org",
+    "domain": "cryptomator.org",
+    "category": "privacy-security",
+    "tagline": "Encrypt your cloud files before they leave your device.",
+    "summary": "Cryptomator puts an encrypted vault inside Dropbox, Google Drive, OneDrive or any cloud folder. Files are locked on your device before upload, so the cloud provider only sees scrambled data, and the app is free and open source.",
+    "detailedGuide": [
+      "Install Cryptomator for Windows, macOS, Linux, Android or iOS, then create a new vault inside your synced cloud folder.",
+      "Set a strong password and choose where the vault folder lives. Unlock the vault to get a normal drive letter or folder that your apps can use.",
+      "Save files into the unlocked vault as usual. Lock it when you finish, and the cloud app syncs only the encrypted copies."
+    ],
+    "bestFor": "People who store private documents in cloud services",
+    "keyFeatures": [
+      "Client side AES encryption",
+      "Works with Dropbox, Google Drive, OneDrive and local folders",
+      "Free and open source (GPLv3)",
+      "Apps for desktop and mobile"
+    ],
+    "proTip": "Keep the vault password in a password manager such as Bitwarden. There is no password recovery if you lose it.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "bitwarden",
+      "proton-mail",
+      "tor-browser"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-21",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "url": "https://obsidian.md",
+    "domain": "obsidian.md",
+    "category": "productivity",
+    "tagline": "Local-first notes that link together into your own knowledge base.",
+    "summary": "Obsidian writes your notes as plain Markdown files on your own device, so you own them and can read them in any editor. Links between notes, tags and a graph view turn scattered notes into a connected wiki for study, research or work.",
+    "detailedGuide": [
+      "Install the app, choose a folder as your vault, and create your first note. Every note is a simple .md file in that folder.",
+      "Type two square brackets around a note name to link to it. Links create new notes when the target does not exist yet.",
+      "Open the graph view to see how your notes connect, and add community plugins from the settings menu when you need extras like a calendar or kanban board."
+    ],
+    "bestFor": "Students, writers and researchers who want linked notes they fully own",
+    "keyFeatures": [
+      "Notes stored as plain Markdown files on your device",
+      "Wiki style links, tags and graph view",
+      "Free for personal use, no account needed",
+      "Large plugin library with sync and publish as paid extras"
+    ],
+    "proTip": "Keep one note per idea and link it from a few project notes. The graph stays readable and backlinks show you where each idea is used.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "notion",
+      "tldraw",
+      "excalidraw"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "jitsi-meet",
+    "name": "Jitsi Meet",
+    "url": "https://meet.jit.si",
+    "domain": "meet.jit.si",
+    "category": "free-utilities",
+    "tagline": "Free video calls in the browser with no account or install.",
+    "summary": "Jitsi Meet starts a video meeting from a browser tab in seconds. There is no sign up, no time limit and no software to install, and the whole platform is open source so anyone can host their own server.",
+    "detailedGuide": [
+      "Open meet.jit.si and type a room name. Share the link with the people you want to call.",
+      "Use the toolbar to mute, share your screen, record or open a text chat during the call.",
+      "For regular meetings, create a room with a hard to guess name and reuse it. Anyone with the link can join."
+    ],
+    "bestFor": "Quick group calls, online classes and screen sharing without paid plans",
+    "keyFeatures": [
+      "No account, no install, no meeting time limit",
+      "Screen sharing, chat and recording",
+      "Open source server software you can self-host",
+      "Works on desktop and mobile browsers"
+    ],
+    "proTip": "Use a long random room name for private calls. Short obvious names can be joined by anyone who guesses them.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "localsend",
+      "obs-studio",
+      "tor-browser"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "open-library",
+    "name": "Open Library",
+    "url": "https://openlibrary.org",
+    "domain": "openlibrary.org",
+    "category": "learning-docs",
+    "tagline": "Borrow and read millions of books free from an open library catalog.",
+    "summary": "Open Library is an Internet Archive project that catalogs millions of books and lets you borrow scanned copies for free with a free account. It also links out to public domain books you can read or download at once.",
+    "detailedGuide": [
+      "Search by title, author or subject, then open a book page to see the available editions and formats.",
+      "Create a free account to borrow a scanned copy for a limited time, or click a public domain edition to read it in the browser right away.",
+      "Use reading lists and the subject pages to follow a topic across books, and check the editions list when the first scan is already borrowed."
+    ],
+    "bestFor": "Readers and students looking for free access to old and out of print books",
+    "keyFeatures": [
+      "Millions of cataloged books with editions and covers",
+      "Free borrowing of scanned copies with an account",
+      "Public domain titles to read online or download",
+      "Reading lists and subject browsing"
+    ],
+    "proTip": "If a title is checked out, open the editions list. Older editions are often available to read immediately.",
+    "pricing": "Free",
+    "alternatives": [
+      "project-gutenberg",
+      "mit-opencourseware",
+      "openstax"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "openstax",
+    "name": "OpenStax",
+    "url": "https://openstax.org",
+    "domain": "openstax.org",
+    "category": "learning-docs",
+    "tagline": "Peer reviewed university textbooks free to read and download.",
+    "summary": "OpenStax publishes free, peer reviewed textbooks for college courses in maths, science, business and humanities. Every book is available to read online or download as a PDF, with no sign up and no cost.",
+    "detailedGuide": [
+      "Browse by subject from the home page and open a book to see its table of contents and description.",
+      "Read chapters in the browser or download the PDF or print copy option for offline study.",
+      "Use the instructor resources section for slides and test banks if you teach a course from the book."
+    ],
+    "bestFor": "College students and teachers who need a full textbook without paying",
+    "keyFeatures": [
+      "Peer reviewed textbooks from university authors",
+      "Free online reading and PDF downloads",
+      "Maths, science, business and humanities titles",
+      "Instructor resources with slides and question banks"
+    ],
+    "proTip": "Check the book's update date and errata page first. Corrections are listed there and matter for problem sets.",
+    "pricing": "Free",
+    "alternatives": [
+      "mit-opencourseware",
+      "open-library",
+      "khan-academy"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "geogebra",
+    "name": "GeoGebra",
+    "url": "https://www.geogebra.org",
+    "domain": "geogebra.org",
+    "category": "learning-docs",
+    "tagline": "Interactive maths tools for geometry, algebra, graphs and statistics.",
+    "summary": "GeoGebra puts a graphing calculator, geometry tool, spreadsheet and 3D view in one free web app. Teachers and students use ready made activities or build their own interactive diagrams and share them with a link.",
+    "detailedGuide": [
+      "Pick a calculator from the home page: graphing, geometry, 3D or scientific, and start typing equations or placing points.",
+      "Search the activity library for the topic you are studying and open a ready made interactive worksheet.",
+      "Save your work to a free account to get a share link, and open the same file on the mobile app when you need it offline."
+    ],
+    "bestFor": "Students and teachers working through maths and science visually",
+    "keyFeatures": [
+      "Graphing, geometry, spreadsheet and 3D tools",
+      "Large library of free classroom activities",
+      "Share links and embed interactive worksheets",
+      "Free apps for web, desktop and mobile"
+    ],
+    "proTip": "Use the input bar with named sliders. Dragging a slider then shows how one value changes the whole shape.",
+    "pricing": "Free",
+    "alternatives": [
+      "wolfram-alpha",
+      "khan-academy",
+      "mit-opencourseware"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "krita",
+    "name": "Krita",
+    "url": "https://krita.org",
+    "domain": "krita.org",
+    "category": "design-media",
+    "tagline": "Free open source painting studio for digital artists and illustrators.",
+    "summary": "Krita is a painting program built for illustrators, concept artists and comic makers. It brings a large brush engine, animation frames and wrap around mode for textures, all free with no subscription.",
+    "detailedGuide": [
+      "Download the desktop app for Windows, macOS or Linux, then create a new canvas with the size and resolution you need.",
+      "Open the brush presets docker to try the paint, ink and blending brushes, and press F5 to tweak size, opacity and texture.",
+      "Use the animation timeline for frame by frame work, and save as .kra while working so layers stay editable."
+    ],
+    "bestFor": "Digital painters and comic artists who want a free desktop studio",
+    "keyFeatures": [
+      "Large brush engine with textured and blending brushes",
+      "Layer, vector and assistant tools for clean line work",
+      "Frame by frame animation timeline",
+      "Free and open source on Windows, macOS and Linux"
+    ],
+    "proTip": "Turn on wrap around mode when painting seamless textures. Edges repeat while you draw so tiles line up.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "gimp",
+      "photopea",
+      "inkscape"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "inkscape",
+    "name": "Inkscape",
+    "url": "https://inkscape.org",
+    "domain": "inkscape.org",
+    "category": "design-media",
+    "tagline": "Free vector editor for logos, icons and print ready artwork.",
+    "summary": "Inkscape is a full vector graphics editor that works with SVG as its native format. It handles logos, icons, diagrams and print artwork, with path tools that stay sharp at any size.",
+    "detailedGuide": [
+      "Download the app for your system and open a new document. Set the page size to match the final output.",
+      "Draw with the shape tools first, then use the node editor to refine paths, and the path operations menu to combine or cut shapes.",
+      "Export PNG copies at the exact pixel size you need, and keep the .svg file as the master you edit later."
+    ],
+    "bestFor": "Designers making logos, icons and scalable artwork on a budget",
+    "keyFeatures": [
+      "Native SVG editing with full path tools",
+      "Boolean path operations and node editing",
+      "Text on path and bitmap tracing",
+      "Runs on Windows, macOS and Linux"
+    ],
+    "proTip": "Use the XML editor only for fixes. Clearing a stray transform attribute often solves shapes that snap to the wrong place.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "figma",
+      "photopea",
+      "krita"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "codesandbox",
+    "name": "CodeSandbox",
+    "url": "https://codesandbox.io",
+    "domain": "codesandbox.io",
+    "category": "free-utilities",
+    "tagline": "Run and share code projects in the browser with live preview.",
+    "summary": "CodeSandbox gives you a full development environment in a browser tab. Start from a template for React, Vue, Node or plain HTML, edit files and see the live preview update, then share the link so others can run the same code.",
+    "detailedGuide": [
+      "Create a sandbox from a template, or import a GitHub repository to work on it in the browser.",
+      "Edit files in the panel on the left and watch the preview reload. The built in terminal and dependency panel handle installs.",
+      "Click share to send an editor link or a read only preview link, and fork any public sandbox to build on it."
+    ],
+    "bestFor": "Learners and teams who want to try code without setting up a machine",
+    "keyFeatures": [
+      "Browser IDE with live preview and terminal",
+      "Templates for popular frameworks and static sites",
+      "Import from GitHub and export back",
+      "Share and fork sandboxes with a link"
+    ],
+    "proTip": "Fork a working example instead of starting empty. You get a runnable project with the right config already in place.",
+    "pricing": "Freemium",
+    "alternatives": [
+      "hoppscotch",
+      "json-crack",
+      "regex101"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "ossu-computer-science",
+    "name": "OSSU Computer Science",
+    "url": "https://github.com/ossu/computer-science",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "A free self taught computer science degree path built from open courses.",
+    "summary": "Open Source Society University collects free online courses into one ordered curriculum that matches a computer science degree. Each course links to free video lectures and assignments, so you can follow the path at your own pace.",
+    "detailedGuide": [
+      "Open the curriculum section and read the introduction and prerequisite chart before picking a course.",
+      "Follow the courses in order, starting with programming and maths, and use the linked lecture playlists and assignments for each one.",
+      "Track progress with the repo's checklist and join the community chat when you want study partners for a course."
+    ],
+    "bestFor": "Self learners who want a structured computer science path without tuition",
+    "keyFeatures": [
+      "Full curriculum mapped to a CS degree",
+      "Free courses, lectures and assignments for each step",
+      "MIT licence, community maintained",
+      "Progress checklist and study community links"
+    ],
+    "proTip": "Do the programming course fully before moving on. The later courses assume you can already write and debug code.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "coding-interview-university",
+      "the-odin-project",
+      "mit-opencourseware"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "javascript-algorithms",
+    "name": "JavaScript Algorithms",
+    "url": "https://github.com/trekhleb/javascript-algorithms",
+    "domain": "github.com",
+    "category": "learning-docs",
+    "tagline": "Algorithms and data structures in JavaScript with clear explanations.",
+    "summary": "This repository implements common algorithms and data structures in JavaScript, each with an explanation and links to further reading. It works as a study guide for interviews and as a reference you can read in the browser.",
+    "detailedGuide": [
+      "Browse the contents table and open a topic such as sorting or graphs to see its explanation and complexity notes.",
+      "Read the JavaScript file for each implementation, then run the tests locally or in the browser playground linked from the README.",
+      "Use the Big O cheat sheet in the repo as a quick revision page before an interview."
+    ],
+    "bestFor": "Developers revising data structures and algorithms for interviews",
+    "keyFeatures": [
+      "Algorithms and data structures with explanations",
+      "Complexity notes and Big O cheat sheet",
+      "Tested JavaScript implementations",
+      "MIT licence, over 190k stars"
+    ],
+    "proTip": "Read the explanation, close the file and rewrite the algorithm yourself. Recall beats re-reading for interview prep.",
+    "pricing": "Open Source",
+    "alternatives": [
+      "the-algorithms",
+      "coding-interview-university",
+      "system-design-primer"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   }
 ]
