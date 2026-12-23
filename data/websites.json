@@ -2568,5 +2568,36 @@
     "featured": false,
     "addedAt": "2026-12-22",
     "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "healthvietnam",
+    "name": "HealthVietnam",
+    "url": "https://healthvietnam.com",
+    "domain": "healthvietnam.com",
+    "category": "free-utilities",
+    "tagline": "60 free browser-private clinical calculators, 52 health quizzes, and a read-only Remote MCP server.",
+    "summary": "HealthVietnam provides 60 medical and health calculators that run entirely in your browser without sending personal health data to any server, alongside 52 evidence-based self-assessment quizzes across 28 specialties. It also offers a 134,700+ Vietnam medical facility directory, 15 language editions, 5 downloadable AI skills, and a zero-auth read-only Remote MCP endpoint. Educational reference only, not medical advice.",
+    "detailedGuide": [
+      "Open a clinical calculator or specialty quiz directly in your browser without creating an account or uploading personal health records.",
+      "Review transparent formula sources and unit conversions inside the public Methodology Centers across all supported languages.",
+      "Connect compatible AI assistants to the zero-auth Remote MCP endpoint at https://healthvietnam.com/mcp using generic clinical numbers only (never send personally identifiable data)."
+    ],
+    "bestFor": "Clinicians, health students, patients seeking educational calculators, and developers using medical MCP tools",
+    "keyFeatures": [
+      "60 browser-private clinical calculators with Zero-PHI execution",
+      "52 evidence-based health quizzes across 28 specialties",
+      "Zero-auth read-only Remote MCP endpoint with 12 tools (60/60 calculators)",
+      "134,700+ Vietnam medical and BHYT facilities across 15 languages"
+    ],
+    "proTip": "Check the Methodology Center link on any calculator to inspect clinical equations, unit conversions, and peer-reviewed references before citing numbers.",
+    "pricing": "Free",
+    "alternatives": [
+      "wolfram-alpha",
+      "openstreetmap",
+      "have-i-been-pwned"
+    ],
+    "featured": false,
+    "addedAt": "2026-12-23",
+    "updatedAt": "2026-12-23"
   }
 ]

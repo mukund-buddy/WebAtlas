@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:39:56.383Z",
+  "generatedAt": "2026-12-23T07:52:53.988Z",
   "note": "Icons are fetched from each site's own domain for identification only. Trademarks belong to their owners.",
   "logos": {
     "google-search": {
@@ -903,6 +903,17 @@
       "rel": "icon",
       "sizes": "",
       "fetchedAt": "2026-12-22T03:39:55.982Z"
+    },
+    "healthvietnam": {
+      "file": "assets/logos/healthvietnam.ico",
+      "source": "https://healthvietnam.com/favicon.ico",
+      "page": "https://healthvietnam.com/",
+      "contentType": "image/vnd.microsoft.icon",
+      "bytes": 6705,
+      "sha256": "560543183aadcabb",
+      "rel": "favicon",
+      "sizes": "",
+      "fetchedAt": "2026-12-23T07:52:53.587Z"
     }
   }
 }
